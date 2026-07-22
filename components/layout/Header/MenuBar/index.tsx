@@ -8,7 +8,7 @@ const links = [
   { href: "/", label: "About Me" },
   { href: "/contact", label: "Contact Me" },
   { href: "/articles", label: "See Articles" },
-  { href: "/about-this-site", label: "About This Site" },
+  { href: "/about-site", label: "About This Site" },
 ];
 
 export default function MenuBar() {

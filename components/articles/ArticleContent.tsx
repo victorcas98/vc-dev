@@ -21,8 +21,12 @@ export default function ArticleContent({
       <ReactMarkdown
         remarkPlugins={[remarkGfm]}
         components={{
-          code(props) {
-            return <CodeBlock {...props} />;
+          code({ className, children }) {
+            const isBlock = /language-/.test(className ?? "");
+            if (isBlock) {
+              return <CodeBlock>{children}</CodeBlock>;
+            }
+            return <code className={className}>{children}</code>;
           },
         }}
       >

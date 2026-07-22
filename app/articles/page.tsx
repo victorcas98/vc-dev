@@ -10,7 +10,7 @@ export default async function ArticlesPage() {
         Articles
       </h1>
 
-      <section className="flex flex-col gap-12 w-full">
+      <section className="flex flex-col gap-8 w-full">
         {articles.map((article) => (
           <ArticleCard
             key={article.id}

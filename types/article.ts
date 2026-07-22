@@ -5,8 +5,6 @@ export interface Article {
   title: string;
   description: string;
 
-  coverImage: string;
-
   tags: string[];
 
   readingTime: number;

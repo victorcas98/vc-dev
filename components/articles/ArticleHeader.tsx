@@ -1,7 +1,7 @@
-import Image from "next/image";
 import Link from "next/link";
 
 import { Article } from "@/types/article";
+import GradientImage from "./GradientImage";
 
 interface Props {
   article: Article;
@@ -20,15 +20,8 @@ export default function ArticleHeader({
         ← Return to Articles
       </Link>
 
-      <div className="relative w-full h-32">
-        <Image
-          src={article.coverImage}
-          alt={article.title}
-          fill
-          className="object-cover bg-green-200"
-        />
-      </div>
-
+      <GradientImage slug={article.slug} />
+      
       <h1 className="lg:text-6xl text-4xl text-primary">
         {article.title}
       </h1>

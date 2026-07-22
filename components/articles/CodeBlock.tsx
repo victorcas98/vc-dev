@@ -17,7 +17,7 @@ export default function CodeBlock({
     className?.replace("language-", "") ?? "text";
 
   return (
-    <div className="my-8 overflow-hidden rounded-card bg-surface">
+    <div >
       <header className="flex items-center justify-between border-b border-border p-4">
         <span>{language}</span>
 
